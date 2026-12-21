@@ -24,7 +24,7 @@ Parquet2 = "98572fba-bba0-415d-956f-fa77e587d26d"
 ChuiFramesParquet2Ext = "Parquet2"
 
 [compat]
-Arrow = "2.8"
+Arrow = "2.8, 3"
 CSV = "1"
 CodecLz4 = "0.4"
 CodecZstd = "0.8"
